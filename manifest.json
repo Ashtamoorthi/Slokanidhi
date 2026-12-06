@@ -1,0 +1,22 @@
+{
+  "manifest_version": 2,
+  "updated_at": 1796553764642,
+  "update_files": [
+    {
+      "file_name": "Authors_Share\/Authors_Share_patch_1796553718473.impdata",
+      "title": "Authors Share Update v1",
+      "description": "",
+      "data_type": "Authors Share",
+      "app_id": "SLOKANIDHI",
+      "version": 1,
+      "min_app_version": 1,
+      "mandatory": true,
+      "auto_apply": true,
+      "update_info": "",
+      "category": "Authors Share",
+      "size": "1 KB",
+      "size_bytes": 1050,
+      "sha256": "2a8fce9928c90ec08df0abe3351aa9ca85c9388811420829e8956082decd0726"
+    }
+  ]
+}
