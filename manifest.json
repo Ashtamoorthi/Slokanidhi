@@ -1,6 +1,6 @@
 {
   "manifest_version": 2,
-  "updated_at": 1796553764642,
+  "updated_at": 1796558477902,
   "update_files": [
     {
       "file_name": "Authors_Share\/Authors_Share_patch_1796553718473.impdata",
@@ -17,6 +17,22 @@
       "size": "1 KB",
       "size_bytes": 1050,
       "sha256": "2a8fce9928c90ec08df0abe3351aa9ca85c9388811420829e8956082decd0726"
+    },
+    {
+      "file_name": "Slokas_patch_1796558418283.impdata",
+      "title": "Slokas Update v1",
+      "description": "പുതിയ ശ്ലോകം ചേർത്തു",
+      "data_type": "Slokas",
+      "app_id": "SLOKANIDHI",
+      "version": 1,
+      "min_app_version": 1,
+      "mandatory": true,
+      "auto_apply": true,
+      "update_info": "പുതിയ ശ്ലോകം ചേർത്തു",
+      "category": "Slokas",
+      "size": "1 KB",
+      "size_bytes": 1266,
+      "sha256": "ce02b011581197d73e9eca1753744e8d2b46b7d13b3f3779e0ad3b91a87542df"
     }
   ]
 }
