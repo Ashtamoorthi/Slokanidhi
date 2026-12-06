@@ -1,54 +1,22 @@
 {
   "manifest_version": 2,
-  "updated_at": 1796576624916,
+  "updated_at": 1796578274825,
   "update_files": [
     {
-      "file_name": "Authors_Share\/Authors_Share_patch_1796553718473.impdata",
-      "title": "Authors Share Update v1",
-      "description": "",
-      "data_type": "Authors Share",
+      "file_name": "SLOKANIDHI_SYS_UPDATE_1796578180573.impdata",
+      "title": "SLOKANIDHI_SYS_UPDATE Update v1",
+      "description": "System Data Update (Slokas)",
+      "data_type": "SLOKANIDHI_SYS_UPDATE",
       "app_id": "SLOKANIDHI",
       "version": 1,
       "min_app_version": 1,
       "mandatory": true,
       "auto_apply": true,
-      "update_info": "",
-      "category": "Authors Share",
-      "size": "1 KB",
-      "size_bytes": 1050,
-      "sha256": "2a8fce9928c90ec08df0abe3351aa9ca85c9388811420829e8956082decd0726"
-    },
-    {
-      "file_name": "Slokas_patch_1796558418283.impdata",
-      "title": "Slokas Update v1",
-      "description": "പുതിയ ശ്ലോകം ചേർത്തു",
-      "data_type": "Slokas",
-      "app_id": "SLOKANIDHI",
-      "version": 1,
-      "min_app_version": 1,
-      "mandatory": true,
-      "auto_apply": true,
-      "update_info": "പുതിയ ശ്ലോകം ചേർത്തു",
-      "category": "Slokas",
-      "size": "1 KB",
-      "size_bytes": 1266,
-      "sha256": "ce02b011581197d73e9eca1753744e8d2b46b7d13b3f3779e0ad3b91a87542df"
-    },
-    {
-      "file_name": "SysSyncBlueprint_patch_1796576574399.impdata",
-      "title": "SysSyncBlueprint Update v1",
-      "description": "",
-      "data_type": "SysSyncBlueprint",
-      "app_id": "SLOKANIDHI",
-      "version": 1,
-      "min_app_version": 1,
-      "mandatory": true,
-      "auto_apply": true,
-      "update_info": "",
-      "category": "SysSyncBlueprint",
-      "size": "1 KB",
-      "size_bytes": 1034,
-      "sha256": "ddff2647fba57c2cbdac731822db78aa6f4901e8e7039125fae226e046bfc303"
+      "update_info": "Updated Slokas (+0 new, ~1 edited).",
+      "category": "SLOKANIDHI_SYS_UPDATE",
+      "size": "2 KB",
+      "size_bytes": 1774,
+      "sha256": "99b54cb2881c7139242ee97119fa674442d9133d396843a380815d01d12bbdb4"
     }
   ]
 }
